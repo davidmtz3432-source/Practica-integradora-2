@@ -1,0 +1,173 @@
+<HTML>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Formulario Hospital</title>
+</head>
+
+<body bgcolor="#E8F6F3">
+
+<center>
+   <h1 style="color:#2b6cb0;">Ingreso de Paciente</h1>
+   <h3>Institución: IMSS / ISSSTE</h3>
+</center>
+
+<hr><br>
+
+<form action="">
+
+<table border="1" align="center" cellpadding="12" cellspacing="5" width="550" bgcolor="#D6EAF8">
+
+   <!-- DATOS PERSONALES -->
+   <tr bgcolor="#6A91A3">
+      <th colspan="2">Datos Personales</th>
+   </tr>
+
+   <tr>
+      <td>Nombre</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Apellido Paterno</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Apellido Materno</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Edad</td>
+      <td><input type="number" style="width:60%;"></td>
+   </tr>
+
+   <tr>
+      <td>CURP</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Localidad</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Sexo</td>
+      <td>
+         <input type="radio" name="sexo"> Masculino
+         &nbsp;&nbsp;
+         <input type="radio" name="sexo"> Femenino
+      </td>
+   </tr>
+
+   <tr>
+      <td>NSS</td>
+      <td><input type="number" style="width:80%;"></td>
+   </tr>
+
+   <tr>
+      <td>Nacionalidad</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Religión</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <!-- DATOS MÉDICOS -->
+   <tr bgcolor="#6A91A3">
+      <th colspan="2">Datos Médicos</th>
+   </tr>
+
+   <tr>
+      <td>Alergias</td>
+      <td><input type="text" style="width:95%;"></td>
+   </tr>
+
+   <tr>
+      <td>Enfermedades Crónicas</td>
+      <td>
+         <input type="text" placeholder="1" style="width:95%;"><br><br>
+         <input type="text" placeholder="2" style="width:95%;"><br><br>
+         <input type="text" placeholder="3" style="width:95%;">
+      </td>
+   </tr>
+
+   <tr>
+      <td>Tipo de Sangre</td>
+      <td>
+         <select style="width:60%;">
+            <option>-Seleccione-</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+         </select>
+      </td>
+   </tr>
+
+   <tr>
+      <td>Motivo de Consulta</td>
+      <td><textarea rows="3" style="width:95%;"></textarea></td>
+   </tr>
+
+   <tr>
+      <td>Fecha de Ingreso</td>
+      <td><input type="date"></td>
+   </tr>
+
+   <!-- SIGNOS VITALES -->
+   <tr bgcolor="#6A91A3">
+      <th colspan="2">Signos Vitales</th>
+   </tr>
+
+   <tr>
+      <td>Peso</td>
+      <td><input type="number" style="width:60%;"></td>
+   </tr>
+
+   <tr>
+      <td>Talla</td>
+      <td><input type="number" style="width:60%;"></td>
+   </tr>
+
+   <tr>
+      <td>Temperatura</td>
+      <td><input type="number" style="width:60%;"></td>
+   </tr>
+
+   <tr>
+      <td>Presión</td>
+      <td><input type="text" style="width:60%;"></td>
+   </tr>
+
+   <tr>
+      <td>Saturación</td>
+      <td><input type="number" style="width:60%;"></td>
+   </tr>
+
+   <!-- BOTONES -->
+   <tr>
+      <td colspan="2" align="center">
+         <br>
+         <input type="submit" value="Enviar">
+         &nbsp;&nbsp;&nbsp;
+         <input type="reset" value="Cancelar">
+         <br><br>
+      </td>
+   </tr>
+
+</table>
+
+</form>
+
+</body>
+</html>

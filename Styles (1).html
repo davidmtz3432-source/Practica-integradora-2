@@ -1,0 +1,107 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estilos HTML</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 20px;
+    color: #333;
+}
+
+.center {
+    text-align: center;
+    color: #000;
+}
+
+.modulo-container {
+    background-color: #d1e7f8;
+    border: 1px solid #a3c4db;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.modulo-container h2 {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.modulo-container > p {
+    font-style: italic;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.submodulo {
+    background-color: #3498db;
+    border: 1px solid #2980b9;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    color: #fff;
+}
+
+.submodulo h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+    color: #fff;
+}
+
+.submodulo p {
+    margin: 5px 0;
+    color: #fff;
+}
+
+h3, h4, h5, h6 {
+    color: #333;
+}
+
+.div-demostracion {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.resaltado {
+    border: 2px solid red;
+    padding: 2px 5px;
+    background-color: #ffeaea;
+}
+</style>
+
+</head>
+<body>
+
+<h1 class="center">Título Principal</h1>
+
+<div class="modulo-container">
+    <h2>Módulo 1</h2>
+    <p>Descripción del módulo</p>
+
+    <div class="submodulo">
+        <h3>Submódulo 1</h3>
+        <p>Contenido del submódulo</p>
+    </div>
+
+    <div class="submodulo">
+        <h3>Submódulo 2</h3>
+        <p>Más contenido</p>
+    </div>
+</div>
+
+<div class="div-demostracion">
+    <p>Este es un texto con una <span class="resaltado">palabra resaltada</span>.</p>
+</div>
+
+</body>
+</html>
